@@ -4,6 +4,14 @@ A multi-vendor e-commerce website. Customers shop from many stores in one place,
 
 Built with Next.js, React, Redux Toolkit, Tailwind CSS and MongoDB.
 
+![GoCart home page](docs/screenshots/home.png)
+
+| Shop | Seller dashboard | Admin dashboard |
+|---|---|---|
+| ![Shop page with product filters](docs/screenshots/shop.png) | ![Seller dashboard with sales chart](docs/screenshots/seller.png) | ![Admin dashboard with platform totals](docs/screenshots/admin.png) |
+
+The screenshots use the sample data from `npm run seed`.
+
 ## Features
 
 **Customers**
